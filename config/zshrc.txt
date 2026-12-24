@@ -1,5 +1,10 @@
 
 alias g='git'
+alias gp='git pull'
+alias gf='git fetch'
+alias gc='git commit -m'
+alias ga='git add'
+alias gs='git status'
 alias gclean="python3 ~/workspace/handy-scripts/scripts/gclean.py"
 bindkey "^[[1;5C" forward-word
 bindkey "^[[1;5D" backward-word
